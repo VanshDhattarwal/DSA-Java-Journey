@@ -74,7 +74,8 @@ This folder contains my Java solutions to array-based problems along with the co
 - ✅ Median of Two Sorted Arrays
 - ✅ Longest Consecutive Sequence
 - ✅ 4Sum II
-- ✅ 4Sum 
+- ✅ 4Sum
+- ✅ Find the Duplicate Number
 ---
 
 # 🧩 Problems Solved
