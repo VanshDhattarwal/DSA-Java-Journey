@@ -148,6 +148,7 @@ This folder contains my Java solutions to array-based problems along with the co
 | 65 | Palindrome Number (LeetCode 9)                    | Easy        | ✅ |
 | 66 | 4Sum II                                           | Medium      | ✅ |
 | 67 | 4Sum                                              | Medium      | ✅ |
+| 68 | Find the Duplicate Numbe                          | Medium      | ✅ |
 
  
 
